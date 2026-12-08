@@ -1,0 +1,18 @@
+# Datasets (too large for GitHub)
+data/*
+!data/.gitkeep
+!data/telemetry/
+data/telemetry/*
+!data/telemetry/.gitkeep
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
