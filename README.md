@@ -49,6 +49,28 @@ jupyter notebook hybrid_ids.ipynb
 
 Run the cells in order from top to bottom.
 
+## How to run in VS Code (recommended)
+
+1. Install **Python 3.9+** (tick *Add Python to PATH* on Windows) and the VS Code **Python** extension.
+2. In VS Code: *File → Open Folder…* and choose the `ton-iot-hybrid-ids` folder.
+3. Open a terminal (*Terminal → New Terminal*) and run:
+   ```bash
+   python -m venv .venv
+   # Windows:      .venv\Scripts\activate
+   # macOS/Linux:  source .venv/bin/activate
+   python -m pip install --upgrade pip setuptools wheel
+   python -m pip install -r requirements.txt
+   ```
+4. *Ctrl+Shift+P → Python: Select Interpreter* → pick the one in `.venv`.
+5. Put the dataset files in `data/` and `data/telemetry/` (see above).
+6. Open `hybrid_ids.py` and click **Run Python File** (▶ top right), or run `python hybrid_ids.py`.
+
+Results are printed in the terminal; all plots and tables are saved in the `results/` folder.
+If your computer is slow, set `MAX_ROWS = 100000` at the top of `hybrid_ids.py` for a quicker run.
+
+The notebook `hybrid_ids.ipynb` contains the same code; to use it in VS Code also install the
+**Jupyter** extension and choose the `.venv` kernel (top right of the notebook).
+
 ## Requirements
 
 Python 3.9+ and the packages in `requirements.txt`.
